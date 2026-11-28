@@ -1,7 +1,28 @@
 {
-  "nextSeq": 64,
-  "updatedAt": "2026-11-27T23:04:43.008Z",
+  "nextSeq": 65,
+  "updatedAt": "2026-11-28T21:56:58.907Z",
   "entries": [
+    {
+      "id": "LA-0064",
+      "title": "無人の駅前広場の記録",
+      "category": "night",
+      "categoryLabel": "夜間",
+      "recordedAt": "2026-11-28T21:56:58.907Z",
+      "description": "無人の駅前広場。どこから来るのか分からない黄味がかった照明が満ちている。壁紙は褪色し、同じ模様が永遠に繰り返されているように見える。壁には擦り切れた案内図が貼られているが、現在地を示す印はない。",
+      "tags": [
+        "ノスタルジア",
+        "時間断絶",
+        "昭和レトロ"
+      ],
+      "visual": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Nantes_train_station_-_underground_corridor_empty_by_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "attribution": {
+        "creator": "Skimel",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nantes_train_station_-_underground_corridor_empty_by_night.jpg",
+        "provider": "Wikimedia Commons"
+      }
+    },
     {
       "id": "LA-0063",
       "title": "無人の駅前広場の記録",
