@@ -1,7 +1,28 @@
 {
-  "nextSeq": 65,
-  "updatedAt": "2026-11-28T21:56:58.907Z",
+  "nextSeq": 66,
+  "updatedAt": "2026-11-29T21:58:30.844Z",
   "entries": [
+    {
+      "id": "LA-0065",
+      "title": "屋上庭園の記録",
+      "category": "outdoor",
+      "categoryLabel": "屋外",
+      "recordedAt": "2026-11-29T21:58:30.844Z",
+      "description": "屋上庭園。ナトリウムランプの橙色の光だけが頼りだ。どの方向を見ても、出口は見当たらない。床に落ちた一枚のチラシだけが、唯一の時間の手がかりだ。",
+      "tags": [
+        "既視感",
+        "業務用空間",
+        "蛍光灯"
+      ],
+      "visual": "https://upload.wikimedia.org/wikipedia/commons/9/91/Footbridge%2C_Green_Lane%2C_Marchington_-_geograph.org.uk_-_396374.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "attribution": {
+        "creator": "Alan Murray-Rust",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Footbridge,_Green_Lane,_Marchington_-_geograph.org.uk_-_396374.jpg",
+        "provider": "Wikimedia Commons"
+      }
+    },
     {
       "id": "LA-0064",
       "title": "無人の駅前広場の記録",
