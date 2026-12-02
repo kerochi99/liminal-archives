@@ -1,7 +1,28 @@
 {
-  "nextSeq": 67,
-  "updatedAt": "2026-12-01T05:19:17.761Z",
+  "nextSeq": 68,
+  "updatedAt": "2026-12-02T12:47:04.406Z",
   "entries": [
+    {
+      "id": "LA-0067",
+      "title": "深夜の高速道路サービスエリアの記録",
+      "category": "night",
+      "categoryLabel": "夜間",
+      "recordedAt": "2026-12-02T12:47:04.406Z",
+      "description": "深夜の高速道路サービスエリア。照明は生きているが、誰も使っていない。空調の送風音だけが、空間の広さを物語っている。壁には擦り切れた案内図が貼られているが、現在地を示す印はない。",
+      "tags": [
+        "反復構造",
+        "時間断絶",
+        "深夜"
+      ],
+      "visual": "https://upload.wikimedia.org/wikipedia/commons/c/ce/32_And_32B%2C_Church_Street%2C_Mansfield%2C_%28Now_Empty_Shop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "attribution": {
+        "creator": "Enchufla Con Clave",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:32_And_32B,_Church_Street,_Mansfield,_(Now_Empty_Shop).jpg",
+        "provider": "Wikimedia Commons"
+      }
+    },
     {
       "id": "LA-0066",
       "title": "中庭の記録",
