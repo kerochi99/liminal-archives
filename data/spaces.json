@@ -1,7 +1,29 @@
 {
-  "nextSeq": 68,
-  "updatedAt": "2026-12-02T12:47:04.406Z",
+  "nextSeq": 69,
+  "updatedAt": "2026-12-03T16:58:10.580Z",
   "entries": [
+    {
+      "id": "LA-0068",
+      "title": "ガソリンスタンドの記録",
+      "category": "night",
+      "categoryLabel": "夜間",
+      "recordedAt": "2026-12-03T16:58:10.580Z",
+      "description": "ガソリンスタンド。照明は生きているが、誰も使っていない。壁紙は褪色し、同じ模様が永遠に繰り返されているように見える。時計の針は動いているように見えるが、何度確認しても同じ時刻を指す。",
+      "tags": [
+        "ノスタルジア",
+        "反復構造",
+        "空調音",
+        "レムナント"
+      ],
+      "visual": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Empty_road_Teheran.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "attribution": {
+        "creator": "Evgeniy Isaev",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Empty_road_Teheran.jpg",
+        "provider": "Wikimedia Commons"
+      }
+    },
     {
       "id": "LA-0067",
       "title": "深夜の高速道路サービスエリアの記録",
