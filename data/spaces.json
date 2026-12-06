@@ -1,7 +1,29 @@
 {
-  "nextSeq": 70,
-  "updatedAt": "2026-12-05T22:05:21.015Z",
+  "nextSeq": 71,
+  "updatedAt": "2026-12-06T22:10:44.835Z",
   "entries": [
+    {
+      "id": "LA-0070",
+      "title": "待合室の記録",
+      "category": "indoor",
+      "categoryLabel": "屋内",
+      "recordedAt": "2026-12-06T22:10:44.835Z",
+      "description": "待合室。照明は生きているが、誰も使っていない。空調の送風音だけが、空間の広さを物語っている。時計の針は動いているように見えるが、何度確認しても同じ時刻を指す。",
+      "tags": [
+        "夢の記憶",
+        "業務用空間",
+        "昭和レトロ",
+        "反復構造"
+      ],
+      "visual": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Waiting_room_of_Yanshan_Railway_Station_%2820150105103145%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "attribution": {
+        "creator": "N509FZ",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Waiting_room_of_Yanshan_Railway_Station_(20150105103145).JPG",
+        "provider": "Wikimedia Commons"
+      }
+    },
     {
       "id": "LA-0069",
       "title": "展示ホールの記録",
