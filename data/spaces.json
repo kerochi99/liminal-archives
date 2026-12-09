@@ -1,7 +1,29 @@
 {
-  "nextSeq": 72,
-  "updatedAt": "2026-12-08T03:53:20.693Z",
+  "nextSeq": 73,
+  "updatedAt": "2026-12-09T01:04:14.791Z",
   "entries": [
+    {
+      "id": "LA-0072",
+      "title": "中庭の記録",
+      "category": "outdoor",
+      "categoryLabel": "屋外",
+      "recordedAt": "2026-12-09T01:04:14.790Z",
+      "description": "中庭。ナトリウムランプの橙色の光だけが頼りだ。時間の感覚が失われるほど静かで、ただ照明の低い音だけが響く。自動販売機の灯りだけが異様に鮮やかに浮いている。",
+      "tags": [
+        "時間断絶",
+        "蛍光灯",
+        "業務用空間",
+        "昭和レトロ"
+      ],
+      "visual": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Looking_Down_Abandoned_East_Wing%3B_Playground_Pier_Shops%3B_Atlantic_City_NJ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "attribution": {
+        "creator": "Larry Hachucka",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Looking_Down_Abandoned_East_Wing;_Playground_Pier_Shops;_Atlantic_City_NJ.jpg",
+        "provider": "Wikimedia Commons"
+      }
+    },
     {
       "id": "LA-0071",
       "title": "遊歩道の記録",
