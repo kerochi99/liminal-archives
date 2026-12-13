@@ -1,7 +1,29 @@
 {
-  "nextSeq": 73,
-  "updatedAt": "2026-12-12T07:19:58.692Z",
+  "nextSeq": 74,
+  "updatedAt": "2026-12-13T05:46:25.361Z",
   "entries": [
+    {
+      "id": "LA-0073",
+      "title": "深夜の高速道路サービスエリアの記録",
+      "category": "night",
+      "categoryLabel": "夜間",
+      "recordedAt": "2026-12-13T05:46:25.360Z",
+      "description": "深夜の高速道路サービスエリア。点滅する蛍光灯の光が壁を舐めている。時間の感覚が失われるほど静かで、ただ照明の低い音だけが響く。壁には擦り切れた案内図が貼られているが、現在地を示す印はない。",
+      "tags": [
+        "退色",
+        "無人",
+        "静寂",
+        "既視感"
+      ],
+      "visual": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Empty_gate_area_at_Heathrow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "attribution": {
+        "creator": "Grendelkhan",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Empty_gate_area_at_Heathrow.jpg",
+        "provider": "Wikimedia Commons"
+      }
+    },
     {
       "id": "LA-0072",
       "title": "中庭の記録",
