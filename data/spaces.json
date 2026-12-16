@@ -1,7 +1,28 @@
 {
-  "nextSeq": 76,
-  "updatedAt": "2026-12-16T07:14:02.874Z",
+  "nextSeq": 77,
+  "updatedAt": "2026-12-16T22:26:27.492Z",
   "entries": [
+    {
+      "id": "LA-0076",
+      "title": "ロビーの記録",
+      "category": "indoor",
+      "categoryLabel": "屋内",
+      "recordedAt": "2026-12-16T22:26:27.492Z",
+      "description": "ロビー。点滅する蛍光灯の光が壁を舐めている。壁紙は褪色し、同じ模様が永遠に繰り返されているように見える。時計の針は動いているように見えるが、何度確認しても同じ時刻を指す。",
+      "tags": [
+        "空調音",
+        "蛍光灯",
+        "夢の記憶"
+      ],
+      "visual": "https://upload.wikimedia.org/wikipedia/commons/6/63/Ryther_-_classroom_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "attribution": {
+        "creator": "Joe Mabel",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ryther_-_classroom_03.jpg",
+        "provider": "Wikimedia Commons"
+      }
+    },
     {
       "id": "LA-0075",
       "title": "深夜の高速道路サービスエリアの記録",
