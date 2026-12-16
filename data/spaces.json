@@ -1,7 +1,28 @@
 {
-  "nextSeq": 75,
-  "updatedAt": "2026-12-15T11:46:04.182Z",
+  "nextSeq": 76,
+  "updatedAt": "2026-12-16T07:14:02.874Z",
   "entries": [
+    {
+      "id": "LA-0075",
+      "title": "深夜の高速道路サービスエリアの記録",
+      "category": "night",
+      "categoryLabel": "夜間",
+      "recordedAt": "2026-12-16T07:14:02.874Z",
+      "description": "深夜の高速道路サービスエリア。非常口の緑色の light だけが静かに灯っている。先ほどまで誰かがいたような温度が、椅子やカウンターに残っている。ガラス越しに見える向こうの部屋にも、同じ光景が続いている。",
+      "tags": [
+        "深夜",
+        "蛍光灯",
+        "空調音"
+      ],
+      "visual": "https://upload.wikimedia.org/wikipedia/commons/8/82/Pirna_Bahnhof_lub_2023-01-14_img04_Interieur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "attribution": {
+        "creator": "Lukas Beck",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pirna_Bahnhof_lub_2023-01-14_img04_Interieur.jpg",
+        "provider": "Wikimedia Commons"
+      }
+    },
     {
       "id": "LA-0074",
       "title": "駐車場の記録",
