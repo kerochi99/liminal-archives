@@ -1,7 +1,29 @@
 {
-  "nextSeq": 77,
-  "updatedAt": "2026-12-18T19:22:21.788Z",
+  "nextSeq": 78,
+  "updatedAt": "2026-12-19T18:58:26.934Z",
   "entries": [
+    {
+      "id": "LA-0077",
+      "title": "団地の広場の記録",
+      "category": "outdoor",
+      "categoryLabel": "屋外",
+      "recordedAt": "2026-12-19T18:58:26.934Z",
+      "description": "団地の広場。蛍光灯のうち数本が切れ、明暗のまだらを作っている。壁紙は褪色し、同じ模様が永遠に繰り返されているように見える。観葉植物の造花が、埃をかぶったまま佇んでいる。",
+      "tags": [
+        "蛍光灯",
+        "深夜",
+        "時間断絶",
+        "業務用空間"
+      ],
+      "visual": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Azalea_City_Trail_36.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "attribution": {
+        "creator": "Michael Rivera",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Azalea_City_Trail_36.jpg",
+        "provider": "Wikimedia Commons"
+      }
+    },
     {
       "id": "LA-0076",
       "title": "ロビーの記録",
