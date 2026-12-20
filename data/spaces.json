@@ -1,7 +1,28 @@
 {
-  "nextSeq": 78,
-  "updatedAt": "2026-12-19T18:58:26.934Z",
+  "nextSeq": 79,
+  "updatedAt": "2026-12-20T18:58:31.015Z",
   "entries": [
+    {
+      "id": "LA-0078",
+      "title": "ガソリンスタンドの記録",
+      "category": "night",
+      "categoryLabel": "夜間",
+      "recordedAt": "2026-12-20T18:58:31.014Z",
+      "description": "ガソリンスタンド。どこから来るのか分からない黄味がかった照明が満ちている。どこかでBGMが途切れがちに流れているが、曲名は分からない。時計の針は動いているように見えるが、何度確認しても同じ時刻を指す。",
+      "tags": [
+        "無人",
+        "静寂",
+        "蛍光灯"
+      ],
+      "visual": "https://upload.wikimedia.org/wikipedia/commons/6/66/Chatham_Bus_Station_-_geograph.org.uk_-_1660609.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "attribution": {
+        "creator": "David Anstiss",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chatham_Bus_Station_-_geograph.org.uk_-_1660609.jpg",
+        "provider": "Wikimedia Commons"
+      }
+    },
     {
       "id": "LA-0077",
       "title": "団地の広場の記録",
