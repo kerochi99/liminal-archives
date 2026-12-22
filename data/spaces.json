@@ -1,7 +1,27 @@
 {
-  "nextSeq": 79,
-  "updatedAt": "2026-12-21T22:18:22.948Z",
+  "nextSeq": 80,
+  "updatedAt": "2026-12-22T20:37:52.065Z",
   "entries": [
+    {
+      "id": "LA-0079",
+      "title": "空き地の記録",
+      "category": "outdoor",
+      "categoryLabel": "屋外",
+      "recordedAt": "2026-12-22T20:37:52.065Z",
+      "description": "空き地。点滅する蛍光灯の光が壁を舐めている。床のタイルは妙に反射し、歩くたびに軽い耳鳴りのような音を立てる。ガラス越しに見える向こうの部屋にも、同じ光景が続いている。",
+      "tags": [
+        "昭和レトロ",
+        "レムナント"
+      ],
+      "visual": "https://upload.wikimedia.org/wikipedia/commons/4/4c/General_view_of_an_empty_parking_lot_in_front_of_Taiwan_Times_Village%2C_as_taken_on_15th_October_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "attribution": {
+        "creator": "Kai3952",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:General_view_of_an_empty_parking_lot_in_front_of_Taiwan_Times_Village,_as_taken_on_15th_October_2020.jpg",
+        "provider": "Wikimedia Commons"
+      }
+    },
     {
       "id": "LA-0078",
       "title": "ガソリンスタンドの記録",
