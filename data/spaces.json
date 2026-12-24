@@ -1,7 +1,28 @@
 {
-  "nextSeq": 81,
-  "updatedAt": "2026-12-23T20:19:46.089Z",
+  "nextSeq": 82,
+  "updatedAt": "2026-12-24T20:23:07.348Z",
   "entries": [
+    {
+      "id": "LA-0081",
+      "title": "空き地の記録",
+      "category": "outdoor",
+      "categoryLabel": "屋外",
+      "recordedAt": "2026-12-24T20:23:07.347Z",
+      "description": "空き地。ナトリウムランプの橙色の光だけが頼りだ。どこかでBGMが途切れがちに流れているが、曲名は分からない。観葉植物の造花が、埃をかぶったまま佇んでいる。",
+      "tags": [
+        "空調音",
+        "夢の記憶",
+        "レムナント"
+      ],
+      "visual": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Empty_pool_at_The_John_Madejski_Garden_-_geograph.org.uk_-_3307775.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "attribution": {
+        "creator": "Roger Jones",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Empty_pool_at_The_John_Madejski_Garden_-_geograph.org.uk_-_3307775.jpg",
+        "provider": "Wikimedia Commons"
+      }
+    },
     {
       "id": "LA-0080",
       "title": "夜間診療の待合室の記録",
