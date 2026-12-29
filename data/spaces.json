@@ -1,7 +1,27 @@
 {
-  "nextSeq": 82,
-  "updatedAt": "2026-12-29T00:00:13.586Z",
+  "nextSeq": 83,
+  "updatedAt": "2026-12-29T21:39:50.033Z",
   "entries": [
+    {
+      "id": "LA-0082",
+      "title": "コンビニの店内の記録",
+      "category": "night",
+      "categoryLabel": "夜間",
+      "recordedAt": "2026-12-29T21:39:50.033Z",
+      "description": "コンビニの店内。点滅する蛍光灯の光が壁を舐めている。どこかでBGMが途切れがちに流れているが、曲名は分からない。天井のタイルに雨染みのような跡が規則的に並んでいる。",
+      "tags": [
+        "ノスタルジア",
+        "時間断絶"
+      ],
+      "visual": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Empty_street_of_Seoul_at_night%2C_April_21%2C_1960%2C_The_Dong-A_Ilbo_01.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "attribution": {
+        "creator": "The Dong-A Ilbo / 동아일보",
+        "license": "Public domain",
+        "licenseUrl": null,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Empty_street_of_Seoul_at_night,_April_21,_1960,_The_Dong-A_Ilbo_01.png",
+        "provider": "Wikimedia Commons"
+      }
+    },
     {
       "id": "LA-0081",
       "title": "空き地の記録",
