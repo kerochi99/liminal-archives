@@ -1,7 +1,29 @@
 {
-  "nextSeq": 83,
-  "updatedAt": "2026-12-29T21:39:50.033Z",
+  "nextSeq": 84,
+  "updatedAt": "2026-12-30T23:45:19.914Z",
   "entries": [
+    {
+      "id": "LA-0083",
+      "title": "中庭の記録",
+      "category": "outdoor",
+      "categoryLabel": "屋外",
+      "recordedAt": "2026-12-30T23:45:19.913Z",
+      "description": "中庭。照明は生きているが、誰も使っていない。時間の感覚が失われるほど静かで、ただ照明の低い音だけが響く。ガラス越しに見える向こうの部屋にも、同じ光景が続いている。",
+      "tags": [
+        "無人",
+        "反復構造",
+        "静寂",
+        "蛍光灯"
+      ],
+      "visual": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Disabled_Parking_Space_in_Virreina_Neighbourhood.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "attribution": {
+        "creator": "Daniel Capilla",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Disabled_Parking_Space_in_Virreina_Neighbourhood.jpg",
+        "provider": "Wikimedia Commons"
+      }
+    },
     {
       "id": "LA-0082",
       "title": "コンビニの店内の記録",
