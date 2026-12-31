@@ -1,7 +1,29 @@
 {
-  "nextSeq": 84,
-  "updatedAt": "2026-12-30T23:45:19.914Z",
+  "nextSeq": 85,
+  "updatedAt": "2026-12-31T21:08:28.422Z",
   "entries": [
+    {
+      "id": "LA-0084",
+      "title": "中庭の記録",
+      "category": "outdoor",
+      "categoryLabel": "屋外",
+      "recordedAt": "2026-12-31T21:08:28.422Z",
+      "description": "中庭。点滅する蛍光灯の光が壁を舐めている。先ほどまで誰かがいたような温度が、椅子やカウンターに残っている。自動販売機の灯りだけが異様に鮮やかに浮いている。",
+      "tags": [
+        "静寂",
+        "無人",
+        "時間断絶",
+        "ノスタルジア"
+      ],
+      "visual": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Sanctuary_of_Asclepius_at_Epidaurus_-_Hestiatorion_or_Banqueting_Hall_-_52042446079.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "attribution": {
+        "creator": "TimeTravelRome",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sanctuary_of_Asclepius_at_Epidaurus_-_Hestiatorion_or_Banqueting_Hall_-_52042446079.jpg",
+        "provider": "Wikimedia Commons"
+      }
+    },
     {
       "id": "LA-0083",
       "title": "中庭の記録",
